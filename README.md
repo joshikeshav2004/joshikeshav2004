@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**joshikeshav2004/joshikeshav2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💫 About Me:
+---
+BCA student and DevOps intern aspirant focused on building practical, automation-driven systems.
+Hands-on with Linux, Docker, Nginx, Git, Bash, and basic Ansible, working on CI/CD pipelines, containerized apps, and self-healing systems.
 
-Here are some ideas to get you started:
+Built an auto-healing Docker service that detects failures, restarts services, and sends real-time Discord alerts. Deployed 3-tier and static apps using Docker and Nginx.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+keshav kumar sharma
+
+Prioritizing hands-on experience and system reliability over certifications.
+
+Goal: Secure a DevOps/CloudOps internship and grow by working on real production-style problems.
+
+🌐 Socials:
+[Facebook](https://facebook.com/keshav joshi) Instagram [LinkedIn](https://linkedin.com/in/keshav kumar sharma ) email
+
+📊 GitHub Stats:
+
+
+
+
+
+
